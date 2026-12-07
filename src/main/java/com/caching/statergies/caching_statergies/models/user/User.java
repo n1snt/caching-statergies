@@ -3,14 +3,21 @@ package com.caching.statergies.caching_statergies.models.user;
 import java.sql.Timestamp;
 
 public class User {
-    String id;
+    long id;
     String name;
     Timestamp createdAt;
     Timestamp updatedAt;
 
-    public User() {};
+    public User() {}
 
-    public String getId() {
+    public User(long id, String name, Timestamp createdAt, Timestamp updatedAt) {
+        this.id = id;
+        this.name = name;
+        this.createdAt = createdAt;
+        this.updatedAt = updatedAt;
+    }
+
+    public long getId() {
         return id;
     }
 
